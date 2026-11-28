@@ -1,5 +1,9 @@
 
-interface Computer{       // class Computer{public abstract void code();}  // abstract class can have abstract method but interface can have only abstract method
+interface Computer{       
+    // class Computer{
+// public abstract 
+// void code();
+// }  // abstract class can have abstract method but interface can have only abstract method
         void code();      // interface is used to achieve loose coupling
    
     
@@ -33,6 +37,8 @@ public class Losecouple{
         Computer lap=new Laptop();
         Computer desk=new Desktop();
 
-        dev.develop(desk);
+        dev.develop(lap);
+                dev.develop(desk);
+
     }
 }
