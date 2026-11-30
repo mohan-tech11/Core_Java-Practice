@@ -23,24 +23,25 @@ class Desktop implements Computer{
 }
 
 
-// class Developer{
-//     public void develop(Computer com){
-//         com.code();
-//     }
-// }
+class Developer{
+    public void develop(Computer com){
+        com.code();
+    }
+}
 
 
 public class Losecouple{
     public static void main(String args[]){
         
-        // Developer dev=new Developer();
+        Developer dev=new Developer();
         Computer lap=new Laptop();
         Computer desk=new Desktop();
 
-        // dev.develop(lap);
-        //         dev.develop(desk);
-        lap.code();
-        
+        dev.develop(lap);
+                dev.develop(desk);
+        // lap.code();
+        // desk.code();
+
 
     }
 }
